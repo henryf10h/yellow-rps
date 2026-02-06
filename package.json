@@ -1,0 +1,23 @@
+{
+  "name": "yellow-rps",
+  "version": "1.0.0",
+  "description": "Rock-Paper-Scissors with USDC stakes via Yellow Network state channels (ERC-7824)",
+  "scripts": {
+    "connect": "npx tsx src/scripts/01-connect.ts",
+    "discover": "npx tsx src/scripts/02-discover.ts",
+    "balances": "npx tsx src/scripts/03-check-balances.ts",
+    "play": "npx tsx src/scripts/04-rps-game.ts",
+    "history": "npx tsx src/scripts/05-game-history.ts"
+  },
+  "dependencies": {
+    "@erc7824/nitrolite": "^0.5.0",
+    "dotenv": "^16.4.7",
+    "viem": "^2.39.2",
+    "yellow-ts": "^0.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.3"
+  }
+}
